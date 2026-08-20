@@ -1,0 +1,47 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Apr 14, 2026, 7:24:48 AM
+    Author     : admin
+*/
+
+
+select {
+    width: 100%;
+    padding: 8px 10px;
+    margin: 5px 0 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* ===== LABEL ===== */
+label {
+    font-weight: bold;
+}
+
+/* ===== BUTTON ===== */
+button, .btn {
+    padding: 8px 12px;
+    border: none;
+    background: #1e88e5;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover, .btn:hover {
+    background: #1565c0;
+}
+
+/* ===== FORM BOX ===== */
+.form-container {
+    width: 400px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}

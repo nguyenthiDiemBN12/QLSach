@@ -1,0 +1,171 @@
+/* CONTAINER TỔNG */
+.cart-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cart-container h2 {
+    color: #2c3e50;
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #2c3e50;
+    padding-bottom: 10px;
+}
+
+/* BẢNG DỮ LIỆU GIỎ HÀNG */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+    background: #fff;
+}
+
+.cart-table th {
+    background-color: #2c3e50;
+    color: #ffffff;
+    padding: 12px 15px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.cart-table td {
+    padding: 15px;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: center;
+    vertical-align: middle;
+    color: #333;
+}
+
+/* KHỐNG CHẾ ẢNH BÌA SÁCH (QUAN TRỌNG ĐỂ KHÔNG BỊ PHÌNH ẢNH) */
+.cart-img {
+    width: 80px !important;
+    height: 110px !important;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    display: block;
+    margin: 0 auto;
+}
+
+.book-title {
+    font-weight: 600;
+    text-align: left !important;
+    color: #2c3e50;
+}
+
+/* BỘ TĂNG GIẢM SỐ LƯỢNG */
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+}
+
+.btn-qty {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 28px;
+    height: 28px;
+    background-color: #f1f3f5;
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    border: 1px solid #ced4da;
+    transition: all 0.2s;
+}
+
+.btn-qty:hover {
+    background-color: #e9ecef;
+}
+
+.input-qty {
+    width: 40px;
+    height: 28px;
+    text-align: center;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+}
+
+
+.item-total {
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+.total-price-box {
+    text-align: right;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px 20px;
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    border: 1px solid #e0e0e0;
+    color: #2c3e50;
+}
+
+.total-price-box span {
+    color: #e74c3c;
+    margin-left: 10px;
+}
+
+
+.cart-actions {
+    display: flex;
+    justify-content: space-between;
+}
+
+.cart-actions a {
+    padding: 12px 25px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.btn-back {
+    background-color: #fff;
+    color: #2c3e50;
+    border: 1px solid #2c3e50;
+}
+
+.btn-back:hover {
+    background-color: #2c3e50;
+    color: #fff;
+}
+
+.btn-checkout {
+    background-color: #e74c3c;
+    color: #fff;
+    border: 1px solid #e74c3c;
+}
+
+.btn-checkout:hover {
+    background-color: #c0392b;
+}
+
+.btn-delete {
+    color: #e74c3c;
+    text-decoration: none;
+    font-weight: 500;
+}
+.btn-delete:hover {
+    text-decoration: underline;
+}
+
+.error-msg {
+    background-color: #fde8e8;
+    color: #e74c3c;
+    padding: 12px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    border-left: 4px solid #e74c3c;
+}

@@ -1,0 +1,54 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Apr 14, 2026, 7:25:02 AM
+    Author     : admin
+*/
+
+/* Tăng độ rộng tổng thể của khung Sidebar */
+.sidebar {
+    width: 280px;            /* Tăng độ rộng lên 280px hoặc 300px tùy ý bạn */
+    min-width: 280px;        /* Đảm bảo nó không bị co lại */
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;  /* Xếp các thành phần theo chiều dọc */
+}
+
+/* Định dạng từng dòng Lọc */
+.sidebar label {
+    display: flex;
+    align-items: center;    /* Căn giữa radio và chữ theo chiều dọc */
+    gap: 10px;              /* Khoảng cách giữa nút tròn và chữ */
+    margin-bottom: 12px;    /* Khoảng cách giữa các dòng */
+    white-space: nowrap;    /* QUAN TRỌNG: Ép chữ nằm trên 1 dòng, không xuống hàng */
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Chỉnh nút bấm cho to và đẹp hơn */
+.sidebar .btn {
+    width: 100%;            /* Nút dài bằng khung Sidebar */
+    padding: 10px;
+    background-color: #2196F3; /* Màu xanh giống hình của bạn */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.sidebar .btn:hover {
+    background-color: #1976D2;
+}
+
+/* Chỉnh radio button to lên một xíu cho dễ bấm */
+.sidebar input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}

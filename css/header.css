@@ -1,0 +1,71 @@
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #1e88e5;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-bar {
+    display: flex;
+    width: 400px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 8px;
+    border: none;
+}
+
+.search-bar button {
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+}
+
+.user-actions {
+    display: flex;
+    gap: 20px;
+}
+
+.user-actions a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-register {
+    background: #2ecc71;   /* xanh lá đẹp */
+    padding: 8px 14px;
+    border-radius: 6px;
+    color: white !important;
+    transition: 0.3s;
+}
+
+/* Hover cho đẹp */
+.btn-login:hover {
+    background: #27ae60;
+    transform: scale(1.05);
+}
+.btn-login {
+    background: #2ecc71;   /* xanh lá đẹp */
+    padding: 8px 14px;
+    border-radius: 6px;
+    color: white !important;
+    transition: 0.3s;
+}
+
+/* Hover cho đẹp */
+.btn-register:hover {
+    background: #27ae60;
+    transform: scale(1.05);
+}
+.cart{
+    font-size: 26px;
+}
